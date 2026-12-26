@@ -18,8 +18,10 @@ Eight interactive 16:9 slides (960 × 540 px): one Learner Profile and one IB Gl
 | `Home`, `End` | First / last slide |
 | `M` | Contents map |
 | `Esc` | Close the open sheet, letter, panel or ending |
-| `A` / `D` | Walk left / right through the Hedda drawing room (slide 05) |
-| Letters on the keyboard | Type VEIL, WAR, KEYS, WHO on slide 08 |
+| `A` / `D` | Walk left / right through the Hedda house, from the drawing room into the inner room (slide 05) |
+| `W` `A` `S` `D` + `Shift` | Move Duckie freely around the island, Shift to run (slide 03) |
+| Letters on the keyboard | Type VEIL, WAR, KEYS, WHO in any order on slide 08 |
+| Drag / scroll on the planet | Spin the planet and zoom (slide 08) |
 | `#s1` … `#s8` in the address | Jump to a slide |
 
 Each slide is its own interaction:
@@ -27,13 +29,13 @@ Each slide is its own interaction:
 | # | Work · task | What you do |
 | --- | --- | --- |
 | 01 | Oedipus the King · Learner Profile | Loopsii-style hub: the topic, four points with icons, my thought, and four painted tiles (Characters, Conflicts, Events, Symbols & motifs). Click a tile to open a sheet with a painting and its evidence. |
-| 02 | Oedipus the King · IB Global Issue (Politics, Power and Justice) | A marble king and queen on a temple dais. Click the eight gold tablets around the king to add evidence to the case. At 8/8 the king falls, THEBES turns to EXILE, and the layer tabs (Themes, Conflicts, Insights, Questions) carry the written analysis. |
-| 03 | The Penelopiad · Learner Profile | Walk Duckie the purple duck around the 3D island by clicking five stops (Penelope, Characters, Conflicts, Events, Symbols & motifs). The red pill `let the maids answer` brings the rats out of the well: the island darkens, Duckie flees, and the card becomes the maids' reply. |
-| 04 | The Penelopiad · IB Global Issue (Culture, Identity and Community) | Four evidence cards. `let the maids answer` switches the background, title and every card to the maids' replies; press `send the maids back` to return to Penelope's version. |
-| 05 | Hedda Gabler · Learner Profile | A 3D drawing room (Hammershøi paintings, sofa, desk, stove, cabinet). Walk with `A` / `D` or the walk buttons, then click a glowing marker or object: parchment sheets open for Characters, Conflicts, Events, Symbols & motifs, and the letter holds my thought. |
-| 06 | Hedda Gabler · IB Global Issue (Culture, Identity and Community) | Four objects in the room (stove, manuscript, pistols, vine leaves) each open a section panel; tile all four and the room seals. `Reach for the pistol` opens the ending with Brack's last line and the takeaway. |
+| 02 | Oedipus the King · IB Global Issue (Politics, Power and Justice) | A marble king and queen on a temple dais, ringed by eight robed witnesses holding the case. Click a witness (or use the ledger) to hear a testimony and name the evidence prompt. Every testimony cracks the marble further and throws splinters; at 8/8 blood runs from the statue's eyes, the dais breaks, THEBES turns to EXILE, and the layer tabs (Themes, Conflicts, Insights, Questions) carry the written analysis. |
+| 03 | The Penelopiad · Learner Profile | Walk the baby gosling around a grounded 3D island with `WASD` (or click a stop on the top bar to be walked there). Five stops open the card: Penelope, Characters, Conflicts, Events, Symbols & motifs. `let the maids answer` brings out the ghost maids skipping rope at the well and the rats: Duckie runs and hides, and the card becomes the maids' reply. A minimap sits bottom right. |
+| 04 | The Penelopiad · IB Global Issue (Culture, Identity and Community) | Four evidence cards with photos: Themes, Conflicts, Insights, Questions. Twelve chorus dots hold the twelve maids; click a dot to hear her line (each heard line joins the log), and hearing all twelve switches the background, title and every card to the maids' replies. The Questions card holds a reader verdict vote. `send the maids back` returns to Penelope's version. |
+| 05 | Hedda Gabler · Learner Profile | A two-room 3D house at night (Hammershøi paintings, sofa, desk, stove, pistol case, daybed). Walk left and right with `A` / `D` or the buttons; the drawing room holds the sofa, the desk and the sealed letter, and the inner room through the archway holds the stove and the open pistol case. Click a marker or object: parchment sheets open for Characters, Conflicts, Events, Symbols & motifs, and the letter holds my thought. |
+| 06 | Hedda Gabler · IB Global Issue (Culture, Identity and Community) | A 3D inner room with four clickable objects: the stove, the manuscript, the open pistol case and the bowl of gold vine leaves. Each opens a section panel; collect all four and the room changes: the bolt slides across the door, the fire dies, red light leaks under the door and the pistols catch the last light. Choose an exit from the four buttons; the door, the window and the stove answer with Brack's terms, and the pistol opens the ending with Brack's last line and the takeaway. |
 | 07 | Persepolis · Learner Profile | A 2 × 2 comic spread of historical photographs. Click a photo or the tab row (Characters, Conflicts, Events, Symbols & motifs, My thought) for the evidence sheet. |
-| 08 | Persepolis · IB Global Issue (Politics, Power and Justice) | Type VEIL, WAR, KEYS or WHO (or use the on-screen keys). VEIL wraps the planet in dark cloth, WAR sends planes, smoke and fire into the sky, KEYS adds orbiting gold keys, and WHO brings the veiled girl on the planet into focus and opens her section. |
+| 08 | Persepolis · IB Global Issue (Politics, Power and Justice) | Type VEIL, WAR, KEYS or WHO (or use the on-screen keys, in any order). VEIL drops a pleated black chador over the planet with a slit around Marji; WAR sends jets with trails, falling bombs, flashes, fires and smoke; KEYS rains gold keys that settle into orbit; WHO pulls Marji into a close-up while the planet stops and she waves. Drag the planet to spin it, scroll to zoom, and click the four pins riding the planet to open the sections. `Start again` resets the world. |
 
 ## What comes from each reference site
 
@@ -52,11 +54,10 @@ Fonts: `src/assets/fonts` (inlined into the build).
 
 ## 3D scenes and models
 
-- `public/ref/zeus.glb`, `goddess.glb` — CC0 marble statues from mint.gg, used as Oedipus and Jocasta on slide 02.
-- `public/ref/goose.glb`, `well.glb`, `oak.glb`, `tent.glb` — from agoosetale.com, used on slide 03 (the goose is meshopt-compressed and needs `MeshoptDecoder`); the rats that swarm out of the well are built in code.
+- `public/ref/zeus.glb`, `goddess.glb` — CC0 marble statues from mint.gg, used as the marble king and queen on slide 02. The witnesses, cracks, splinters, blood, dais rubble and braziers are built in code.
+- `public/ref/goose.glb`, `well.glb`, `oak.glb`, `tent.glb` — from agoosetale.com, used on slide 03 (the baby gosling armature is used; the model is meshopt-compressed and needs `MeshoptDecoder`). The ghost maids, rope, rats and minimap are built in code.
 - `public/ref/parchment.webp`, `envelope.webp`, `letter.webp`, `seal.webp` — from jeanmarcledoux.com, used on slide 05.
-- Slides 01, 02, 03, 05 and 08 run Three.js scenes in `src/scenes/`: `s1Loopsii.js`, `s2LookUp.js`, `s3Island.js`, `s5House.js`, `s8Planet.js`.
-- Slide 06 is a 2.5D room built from `public/art/hamm-back.jpg` and `hamm-letter.jpg` with DOM object buttons.
+- Slides 01, 02, 03, 05, 06 and 08 run Three.js scenes in `src/scenes/`: `s1Loopsii.js`, `s2LookUp.js`, `s3Island.js`, `s5House.js`, `s6Room.js`, `s8Planet.js`.
 
 ## Images
 
